@@ -52,6 +52,10 @@ nav { display: flex; gap: 24px; }
 .about h2 { grid-column: 1 / -1; }
 .about p { margin-top: 6px; }
 
+.contact { display: grid; gap: 14px; }
+.contact a { display: inline-block; padding: 6px 0; margin-right: 24px; font-weight: 650; }
+.contact .email { font-size: clamp(20px, 2.7vw, 34px); overflow-wrap: anywhere; margin: 0; }
+
 .title { display: grid; gap: 20px; }
 .title dl { display: flex; flex-wrap: wrap; gap: 14px 48px; margin-top: 8px; }
 .title dl div { max-width: 24em; }

@@ -6,6 +6,7 @@ Portfolio site, built by GitHub Pages (Jekyll) on every push to `main`.
 - `projects/`: one page per project. The lines between the `---` marks hold its title, summary and home page card.
 - `images/<project>/`: photos, plus `project-info.md` notes, which are not published on the site.
 - `style.css`: all styling.
+- `_config.yml`: email, LinkedIn and GitHub links.
 
 To replace a photo, upload a new one under the same name.
 
