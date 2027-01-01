@@ -1,0 +1,21 @@
+# Newest first.
+- dates: Sep 2026 to present
+  role: Undergraduate Research Assistant
+  org: University of Ottawa, Faculty of Engineering
+  about: Blade design iteration and material selection for a wind turbine, under Prof. A. Ahmed.
+  skills: SolidWorks / FEA / Composites / BEM
+- dates: Jun 2026 to Aug 2026
+  role: Software Engineer Intern
+  org: Harms and Humans
+  about: Built a Flask backend and React Native app features, and resolved more than 25 bugs in pre-release QA.
+  skills: Python / Flask / React Native / QA
+- dates: Sep 2025 to Apr 2026
+  role: Mechanical Design Engineer
+  org: University of Ottawa Biomedical Engineering Team
+  about: Designed the elbow joint assembly of a bionic arm prototype as a manufacturable CAD model.
+  skills: SolidWorks / Biomechanics / DFM
+- dates: Sep 2024 to Jun 2025
+  role: Robotics Design Engineer
+  org: FIRST Robotics Canada, Team 7603
+  about: Designed and assembled robot components, working with other subteams on structure and performance.
+  skills: SolidWorks / 3D printing / Electronics

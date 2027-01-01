@@ -1,43 +1,76 @@
 ---
 layout: default
 ---
-<div class="hero">
-  <div class="band">
-    <h1>Aayan Patil</h1>
-    <p class="lead">Engineering student. I design mechanisms in CAD, 3D print and test them, and write the code that makes them move.</p>
-    <p><a class="button" href="#projects">See the projects</a></p>
-  </div>
-  <a href="/energy-harvester/"><img src="/images/energy-harvester/01-main.jpg" alt="Hand holding a grey 3D-printed cylinder, cut open to show blue and black gears inside"></a>
-</div>
-<section id="projects">
-{% assign projects = site.pages | where: "layout", "project" | sort: "order" %}{% for p in projects %}
-<a class="band project" href="{{ p.url }}">
-  <img src="{{ p.card }}" alt="{{ p.card_alt }}" loading="lazy">
-  <div>
-    <h2>{{ p.title }}</h2>
-    <p>{{ p.summary }}</p>
-    <p class="key"><strong>{{ p.key }}</strong> {{ p.key_note }}</p>
-    <span class="go">Read about it</span>
-  </div>
-</a>{% endfor %}
+<section class="band hero">
+  <h1>Aayan Patil</h1>
+  <p class="lead">Mechanical engineering student at the University of Ottawa. Designs mechanisms in CAD, 3D prints and tests them, and writes the code that makes them move.</p>
+  <a class="fig" href="/energy-harvester/">
+    <div class="drawing">
+      <img src="/images/energy-harvester/02-cad.jpg" width="965" height="742" alt="Cutaway CAD render of the energy harvester with seven numbered parts">
+      <svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M35 40 51 49M77 72 54.5 66M29 69 40.8 90.5M21 91 37 90M63 94.5 44.5 93M67 83 45.5 89M79 47 61.5 54"/></svg>
+      <b style="left:35%;top:40%">1</b><b style="left:77%;top:72%">2</b><b style="left:29%;top:69%">3</b><b style="left:21%;top:91%">4</b><b style="left:63%;top:94.5%">5</b><b style="left:67%;top:83%">6</b><b style="left:79%;top:47%">7</b>
+    </div>
+    <div class="legend">
+      <ol>
+        <li>Rack input</li>
+        <li>Three-stage spur gear train</li>
+        <li>90-degree bevel stage</li>
+        <li>DC motor as generator</li>
+        <li>Schottky full-wave rectifier</li>
+        <li>4700 µF capacitor</li>
+        <li>PETG housing</li>
+      </ol>
+      <p>Fig. 1: Rack-and-pinion energy harvester, 49.3:1</p>
+    </div>
+  </a>
 </section>
-<section class="band about" id="about">
-  <h2>What I work with</h2>
-  <div>
-    <h3>Design and analysis</h3>
-    <p>SolidWorks parts and assemblies, gear trains, finite element stress analysis</p>
+<section class="band" id="projects">
+  <h2 class="sheet">Sheet 1 of 4 · Projects</h2>
+  <div class="cards">{% assign projects = site.pages | where: "layout", "project" | sort: "order" %}{% for p in projects %}
+    <a href="{{ p.url }}">
+      <img src="{{ p.card }}" alt="{{ p.card_alt }}" loading="lazy">
+      <div>
+        <p class="tag">{{ p.tag }}</p>
+        <h3>{{ p.title }}</h3>
+        <p>{{ p.summary }}</p>
+        <p class="key"><strong>{{ p.key }}</strong> {{ p.key_note }}</p>
+      </div>
+    </a>{% endfor %}
   </div>
-  <div>
-    <h3>Making and testing</h3>
-    <p>3D printing in PETG, snap-fit closures, fatigue and infill tests, circuits from discrete parts</p>
-  </div>
-  <div>
-    <h3>Control and code</h3>
-    <p>Python on Raspberry Pi, PID control, servos, ultrasonic and motion sensors</p>
+</section>
+<section class="band" id="experience">
+  <h2 class="sheet">Sheet 2 of 4 · Experience</h2>
+  <ol class="jobs">{% for j in site.data.experience %}
+    <li>
+      <p class="dates">{{ j.dates }}</p>
+      <div>
+        <h3>{{ j.role }}</h3>
+        <p class="org">{{ j.org }}</p>
+        <p>{{ j.about }}</p>
+        <p class="tag">{{ j.skills }}</p>
+      </div>
+    </li>{% endfor %}
+  </ol>
+</section>
+<section class="band" id="tools">
+  <h2 class="sheet">Sheet 3 of 4 · Tools</h2>
+  <div class="tools">
+    <div>
+      <h3>Design and analysis</h3>
+      <p>SolidWorks parts and assemblies, gear trains, finite element stress analysis</p>
+    </div>
+    <div>
+      <h3>Making and testing</h3>
+      <p>3D printing in PETG, snap-fit closures, fatigue and infill tests, circuits from discrete parts</p>
+    </div>
+    <div>
+      <h3>Control and code</h3>
+      <p>Python on Raspberry Pi, PID control, servos, ultrasonic and motion sensors</p>
+    </div>
   </div>
 </section>
 <section class="band contact" id="contact">
-  <h2>Contact</h2>
+  <h2 class="sheet">Sheet 4 of 4 · Contact</h2>
   <p><a class="email" href="mailto:{{ site.email }}">{{ site.email }}</a></p>
-  <p><a href="{{ site.linkedin }}">LinkedIn</a> <a href="{{ site.github }}">GitHub</a></p>
+  <p><a href="{{ site.linkedin }}">LinkedIn</a> <a href="/resume.pdf">Resume</a> <a href="{{ site.github }}">GitHub</a></p>
 </section>

@@ -2,6 +2,7 @@
 layout: default
 ---
 <div class="band title">
+  <p class="tag">{{ page.tag }}</p>
   <h1>{{ page.title }}</h1>
   <p class="lead">{{ page.summary }}</p>
   <dl>{% for f in page.facts %}<div><dt>{{ f[0] }}</dt><dd>{{ f[1] }}</dd></div>{% endfor %}</dl>

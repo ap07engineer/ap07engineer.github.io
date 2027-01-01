@@ -3,8 +3,10 @@
 Portfolio site, built by GitHub Pages (Jekyll) on every push to `main`.
 
 - `index.html`: home page. It lists every published page in `projects/`, in `order`.
-- `projects/`: one page per project. The lines between the `---` marks hold its title, summary and home page card.
+- `projects/`: one page per project. The lines between the `---` marks hold its title, tag, summary and home page card.
 - `images/<project>/`: photos, plus `project-info.md` notes, which are not published on the site.
+- `_data/experience.yml`: the Experience list.
+- `resume.pdf`: the resume linked in the menu.
 - `style.css`: all styling.
 - `_config.yml`: email, LinkedIn and GitHub links.
 

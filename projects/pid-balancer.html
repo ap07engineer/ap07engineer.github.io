@@ -3,6 +3,7 @@ layout: project
 title: PID ball balancing machine
 permalink: /pid-balancer/
 order: 2
+tag: Controls / 2026
 summary: A tilting LEGO beam that keeps a rolling ball at a set point, using one noisy distance sensor.
 card: /images/pid-balancer/01-main.jpg
 card_alt: Ball resting on a LEGO beam above a Raspberry Pi and breadboard
@@ -32,7 +33,7 @@ facts:
   <h2>Making it reliable</h2>
   <div>
     <ul>
-      <li><b>False readings.</b> I wrote a script that maps the beam to find where the sensor glitches. Echoes from the walls and ceiling were the cause, so the loop now gives up on an echo after 20 ms and ignores anything outside 2 to 20 cm.</li>
+      <li><b>False readings.</b> A beam-mapping script showed where the sensor glitches. Echoes from the walls and ceiling were the cause, so the loop now gives up on an echo after 20 ms and ignores anything outside 2 to 20 cm.</li>
       <li><b>Integral windup.</b> The integral term resets when the error passes 15 cm.</li>
       <li><b>Jerky motion.</b> The servo moves at most 110 µs per step, or 170 µs when recovering the ball.</li>
       <li><b>Falling off the ends.</b> Corrections get stronger near both ends of the beam, to catch the ball before it drops.</li>

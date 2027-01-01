@@ -3,16 +3,17 @@ layout: project
 title: Rack-and-pinion energy harvester
 permalink: /energy-harvester/
 order: 1
+tag: Mechanical Design / 2025
 summary: A battery-free generator that bolts to a machine's moving rod and turns each stroke into stored electricity.
 card: /images/energy-harvester/02-cad.jpg
 card_alt: Cutaway CAD render of the harvester, with the gear train visible inside its housing
 hero: /images/energy-harvester/01-main.jpg
 key: 20 mJ
-key_note: stored per stroke, against a 35 mJ target. I now know why it fell short.
+key_note: stored per stroke, against a 35 mJ target. The rod's force was never measured.
 facts:
   Client: Naroch
   Course: GNG1103, team of five
-  My role: CAD, 3D printing and housing design
+  Role: CAD, 3D printing and housing design
 ---
 <div class="band pair">
   <figure><img src="/images/energy-harvester/02-cad.jpg" alt="Cutaway CAD render of the harvester"><figcaption>Design: the SolidWorks assembly, cut away</figcaption></figure>
@@ -41,17 +42,17 @@ facts:
       <figure><img src="/images/energy-harvester/06-electronics.jpg" width="96" height="215" alt="Hand-built rectifier circuit with blue leads"><figcaption>The rectifier</figcaption></figure>
       <div>
         <p>A custom full-wave rectifier charges a 4700 µF capacitor, with a 15 V Zener diode to protect it from overvoltage.</p>
-        <p>We built the rectifier from separate Schottky diodes. They drop about 0.3 V, where packaged bridges drop 0.7 to 1 V, so more energy reaches the capacitor. They also fit in the housing, and packaged bridges didn't.</p>
+        <p>The rectifier is built from separate Schottky diodes. They drop about 0.3 V, where packaged bridges drop 0.7 to 1 V, so more energy reaches the capacitor. They also fit in the housing, and packaged bridges didn't.</p>
       </div>
     </div>
   </div>
 </section>
 <section class="band">
-  <h2>My work</h2>
+  <h2>Individual work</h2>
   <div>
-    <p>I modelled the full assembly in SolidWorks and designed the 46 × 132 mm PETG housing, including its bearing seats and shaft alignment. I then printed test pieces at different infill densities and ran fatigue tests on the snap-fit closure.</p>
+    <p>Modelled the full assembly in SolidWorks and designed the 46 × 132 mm PETG housing, including its bearing seats and shaft alignment. Printed test pieces at different infill densities and ran fatigue tests on the snap-fit closure.</p>
     <figure class="small"><img src="/images/energy-harvester/05-prototypes.jpg" width="285" height="265" alt="Printed gears in several colours, two hexagonal snap-fit rings and a yellow half-housing with gears"><figcaption>Infill density and snap-fit test pieces</figcaption></figure>
-    <p>I also ran a finite element analysis of the rod with 5 N on its end. Stress peaks at 0.49 MPa at the flange root. The printed PETG yields at about 50 MPa, a safety factor of roughly 100.</p>
+    <p>Ran a finite element analysis of the rod with 5 N on its end. Stress peaks at 0.49 MPa at the flange root. The printed PETG yields at about 50 MPa, a safety factor of roughly 100.</p>
     <figure><img src="/images/energy-harvester/04-fea.jpg" loading="lazy" alt="Stress plot of the bent rod, mostly blue with a red peak where it meets the flange"><figcaption>Von Mises stress under 5 N end load (deformation exaggerated). Peak at the rod-flange junction.</figcaption></figure>
     <p>For production, the plan was alloy steel for the rack, pinion, gears and shafts, for wear resistance and ductility. The bearings, housing and rod would be stainless steel to resist corrosion.</p>
   </div>
@@ -67,10 +68,10 @@ facts:
   </div>
 </section>
 <section class="band">
-  <h2>What I'd change</h2>
+  <h2>Next iteration</h2>
   <div>
-    <p>We never measured the rod's actual force, so we had to choose the gear ratio by feel. Near 100:1 was too stiff to drive by hand. The final 49.3:1 moved easily but stored too little.</p>
-    <p>Next time I'd start by measuring the force over a full stroke, then size the gear ratio and generator to that load, within the size and budget limits.</p>
+    <p>The rod's actual force was never measured, so the gear ratio had to be chosen by feel. Near 100:1 was too stiff to drive by hand. The final 49.3:1 moved easily but stored too little.</p>
+    <p>The next iteration would start by measuring the force over a full stroke, then size the gear ratio and generator to that load, within the size and budget limits.</p>
   </div>
 </section>
 <section class="band">
