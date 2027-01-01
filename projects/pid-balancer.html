@@ -30,6 +30,25 @@ facts:
   </div>
 </section>
 <section class="band">
+  <h2>Try the controller</h2>
+  <div class="sim">
+    <p>Drop the ball and watch the loop bring it back to 17 cm, or change a gain to see what it does. With K<sub>d</sub> at zero, the ball overshoots and may roll off.</p>
+    <div class="sheet-box">
+      <canvas id="sim-beam" role="img" aria-label="Side view of a ball on a tilting beam, with the distance sensor at the left end and the set point marked at 17 cm"></canvas>
+      <canvas id="sim-plot" role="img" aria-label="Plot of ball position in centimetres over the last 10 seconds, with the 17 cm set point as a dashed line"></canvas>
+      <p id="sim-status"></p>
+      <div class="controls">
+        <label for="kp">K<sub>p</sub> <output id="kp-value" for="kp">4.0</output></label><input id="kp" type="range" min="0" max="12" step="0.1" value="4">
+        <label for="ki">K<sub>i</sub> <output id="ki-value" for="ki">0.1</output></label><input id="ki" type="range" min="0" max="5" step="0.1" value="0.1">
+        <label for="kd">K<sub>d</sub> <output id="kd-value" for="kd">9.0</output></label><input id="kd" type="range" min="0" max="25" step="0.1" value="9">
+      </div>
+      <p class="buttons"><button id="sim-drop">Drop ball</button> <button id="sim-reset" class="plain">Reset gains</button></p>
+    </div>
+    <small>A simplified model with an ideal sensor. The gains are scaled to suit it, so the motion won't match the real machine exactly.</small>
+    <script src="/pid-sim.js" defer></script>
+  </div>
+</section>
+<section class="band">
   <h2>Making it reliable</h2>
   <div>
     <ul>

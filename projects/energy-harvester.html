@@ -15,10 +15,15 @@ facts:
   Course: GNG1103, team of five
   Role: CAD, 3D printing and housing design
 ---
-<div class="band pair">
-  <figure><img src="/images/energy-harvester/02-cad.jpg" alt="Cutaway CAD render of the harvester"><figcaption>Design: the SolidWorks assembly, cut away</figcaption></figure>
-  <figure><img src="/images/energy-harvester/01-main.jpg" alt="The printed prototype held in a hand, gears visible"><figcaption>Build: the working prototype</figcaption></figure>
-</div>
+<figure class="band compare">
+  <div>
+    <img src="/images/energy-harvester/01-main.jpg" alt="Build: the printed prototype held in a hand, gears visible">
+    <img class="top" src="/images/energy-harvester/02-cad.jpg" alt="Design: cutaway CAD render of the harvester">
+    <span>Design</span><span>Build</span><i></i>
+    <input type="range" min="0" max="100" value="50" aria-label="Show more of the design or the build" autocomplete="off" oninput="this.parentNode.style.setProperty('--at', this.value + '%')">
+  </div>
+  <figcaption>Drag to compare the SolidWorks assembly with the working prototype.</figcaption>
+</figure>
 <section class="band">
   <h2>The problem</h2>
   <div>

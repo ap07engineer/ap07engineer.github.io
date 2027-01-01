@@ -7,6 +7,7 @@ Portfolio site, built by GitHub Pages (Jekyll) on every push to `main`.
 - `images/<project>/`: photos, plus `project-info.md` notes, which are not published on the site.
 - `_data/experience.yml`: the Experience list.
 - `resume.pdf`: the resume linked in the menu.
+- `pid-sim.js`: the ball-on-beam simulator on the PID balancer page.
 - `style.css`: all styling.
 - `_config.yml`: email, LinkedIn and GitHub links.
 
