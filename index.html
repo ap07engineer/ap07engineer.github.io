@@ -1,0 +1,38 @@
+---
+layout: default
+---
+<div class="hero">
+  <div class="band">
+    <h1>Aayan Patil</h1>
+    <p class="lead">Engineering student. I design mechanisms in CAD, 3D print and test them, and write the code that makes them move.</p>
+    <p><a class="button" href="#projects">See the projects</a></p>
+  </div>
+  <a href="/energy-harvester/"><img src="/images/energy-harvester/01-main.jpg" alt="Hand holding a grey 3D-printed cylinder, cut open to show blue and black gears inside"></a>
+</div>
+<section id="projects">
+{% assign projects = site.pages | where: "layout", "project" | sort: "order" %}{% for p in projects %}
+<a class="band project" href="{{ p.url }}">
+  <img src="{{ p.card }}" alt="{{ p.card_alt }}" loading="lazy">
+  <div>
+    <h2>{{ p.title }}</h2>
+    <p>{{ p.summary }}</p>
+    <p class="key"><strong>{{ p.key }}</strong> {{ p.key_note }}</p>
+    <span class="go">Read about it</span>
+  </div>
+</a>{% endfor %}
+</section>
+<section class="band about" id="about">
+  <h2>What I work with</h2>
+  <div>
+    <h3>Design and analysis</h3>
+    <p>SolidWorks parts and assemblies, gear trains, finite element stress analysis</p>
+  </div>
+  <div>
+    <h3>Making and testing</h3>
+    <p>3D printing in PETG, snap-fit closures, fatigue and infill tests, circuits from discrete parts</p>
+  </div>
+  <div>
+    <h3>Control and code</h3>
+    <p>Python on Raspberry Pi, PID control, servos, ultrasonic and motion sensors</p>
+  </div>
+</section>

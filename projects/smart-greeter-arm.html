@@ -1,0 +1,39 @@
+---
+layout: project
+title: Smart greeter arm
+permalink: /smart-greeter-arm/
+order: 3
+summary: A doorway greeter that waves back at people who wave at it, instead of at everyone who walks past.
+card: /images/smart-greeter-arm/01-main.jpg
+card_alt: LEGO arm, motion sensor, and LCD above an ultrasonic sensor on a blue base
+hero: /images/smart-greeter-arm/01-main.jpg
+hero_alt: LEGO arm, motion sensor, and LCD above an ultrasonic sensor on a blue base
+hero_caption: Servo-driven LEGO arm (left), PIR motion sensor (center), and ultrasonic sensor with LCD status display (right).
+video: gC43uj1454I
+key: 2 m
+key_note: is about how far away it can watch for a waving hand.
+facts:
+  Type: Personal project
+  Hardware: Raspberry Pi 3 B+, PIR and HC-SR04 sensors, servo, 16×2 LCD, LEGO
+  Software: Python
+---
+<section class="band">
+  <h2>The problem</h2>
+  <div><p>A motion sensor alone would wave at everyone who walks through the door. I wanted a greeter that answers only the people who wave at it.</p></div>
+</section>
+<section class="band">
+  <h2>How it works</h2>
+  <div>
+    <p>Two sensors work as a two-stage trigger. The first confirms that someone is there, and the second confirms that they're waving. That cuts false triggers from people walking by.</p>
+    <ol class="steps">
+      <li><b>Arm it</b> A push button arms and disarms the system. The LCD shows its current state.</li>
+      <li><b>Someone arrives</b> The PIR (passive infrared) motion sensor detects a person coming in.</li>
+      <li><b>They wave</b> The ultrasonic sensor watches for a hand within about 2 m. A wave shows up as the distance rising and falling repeatedly.</li>
+      <li><b>It waves back</b> A single servo swings the LEGO arm back and forth.</li>
+    </ol>
+  </div>
+</section>
+<section class="band">
+  <h2>Result</h2>
+  <div><p>The finished greeter waves back when it detects a hand wave, and can be armed or disarmed from the button with its status on the LCD.</p></div>
+</section>

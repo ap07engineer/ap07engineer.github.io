@@ -1,0 +1,47 @@
+---
+layout: project
+title: Wind turbine blade redesign
+published: false # change to true once Prof. Ahmed agrees (see README.md)
+permalink: /wind-turbine/
+order: 4
+summary: A heavy, near-solid 35 m blade rebuilt as a slender, twisted, hollow one, then checked in simulation.
+card: /images/wind-turbine/01-main.jpg
+card_alt: Two blades side by side, a wide blue paddle and a slender white redesign
+hero: /images/wind-turbine/01-main.jpg
+key: +17%
+key_note: more power, by an estimate from blade element analysis.
+facts:
+  Type: Undergraduate research for Prof. A. Ahmed
+  Status: In progress
+  Methods: CAD, blade element momentum analysis, FEA
+---
+<figure class="band"><img src="/images/wind-turbine/01-main.jpg" alt="Two blades side by side, a wide blue paddle and a slender white redesign"><figcaption>Original blade (blue) vs redesign (white): a solid, untwisted paddle replaced by a slender, twisted, hollow blade.</figcaption></figure>
+<section class="band">
+  <h2>The problem</h2>
+  <div>
+    <p>The project started from an earlier research report on a 35 m blade. Reviewing it showed that its finite element results couldn't be relied on: deflection units were off by a factor of 1,000, the stress and strain implied the wrong material stiffness, and gravity was left out.</p>
+    <p>The blade itself was a near-solid, untwisted paddle shape.</p>
+    <figure><img src="/images/wind-turbine/04-original-fea.jpg" loading="lazy" alt="Stress plot of the original blade with a small hot spot near the root"><figcaption>Original blade under a 415 kN wind load: peak 15 MPa near the root. Low stress because the section is nearly solid, carrying far more material than needed.</figcaption></figure>
+  </div>
+</section>
+<section class="band">
+  <h2>The redesign</h2>
+  <div>
+    <p>I rebuilt the original blade as a baseline, then redesigned it as a hollow, twisted blade. Glass spar caps carry the bending, 69 mm thick at 10 m along the span, joined by two shear webs. The skins have 5 mm of glass on each side of a 30 mm foam core.</p>
+    <figure><img src="/images/wind-turbine/02-section.jpg" loading="lazy" alt="Labelled cross-section of the redesigned blade"><figcaption>Redesigned cross-section 10 m from the root: glass spar caps, two shear webs and foam-cored skins.</figcaption></figure>
+    <p>A blade element momentum (BEM) analysis gave the power. A section model checked strength, stiffness and buckling in a gust. A safety review showed that the first redesign would buckle in gusts, so I added the foam-cored skins, a lightning conductor path and a hollow tip.</p>
+  </div>
+</section>
+<section class="band">
+  <h2>Results so far</h2>
+  <div>
+    <dl class="figures"><div><dt>Power coefficient, estimated</dt><dd>0.41 to 0.48</dd></div><div><dt>Blade mass</dt><dd>10.4 t</dd></div><div><dt>Peak spanwise stress</dt><dd>about 121 MPa</dd></div><div><dt>Buckling factor</dt><dd>1.67</dd></div></dl>
+    <div class="bars">
+      <p>Gust tip deflection limit <b>4.5 m</b></p><div><i style="width:100%"></i></div>
+      <p>Section model <b>4.47 m</b></p><div><i class="hot" style="width:99.3%"></i></div>
+      <p>Composite shell FEA <b>4.10 m</b></p><div><i class="hot" style="width:91.1%"></i></div>
+    </div>
+    <figure><img src="/images/wind-turbine/03-fea.jpg" loading="lazy" alt="Stress maps of both blade skins and a side view of the bent blade"><figcaption>Composite shell FEA under gust load: tension in the pressure skin, compression in the suction skin, and 4.10 m tip deflection against a 4.5 m limit.</figcaption></figure>
+    <p>The buckling factor comes from the section model and isn't confirmed by FEA yet. The next step is to validate the composite layup and buckling in ANSYS.</p>
+  </div>
+</section>

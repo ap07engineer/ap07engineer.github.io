@@ -1,0 +1,53 @@
+---
+layout: project
+title: PID ball balancing machine
+permalink: /pid-balancer/
+order: 2
+summary: A tilting LEGO beam that keeps a rolling ball at a set point, using one noisy distance sensor.
+card: /images/pid-balancer/01-main.jpg
+card_alt: Ball resting on a LEGO beam above a Raspberry Pi and breadboard
+hero: /images/pid-balancer/01-main.jpg
+hero_alt: Ball resting on a LEGO beam above a Raspberry Pi and breadboard
+hero_caption: LEGO frame, servo-driven beam and ultrasonic sensor, with the live control log on screen.
+video: PFI2LEaQQYI
+key: ±3 cm
+key_note: is about how close it held the ball to its set point, most of the time.
+facts:
+  Type: Personal project
+  Hardware: Raspberry Pi, HC-SR04 ultrasonic sensor, hobby servo, LEGO
+  Software: Python
+---
+<section class="band">
+  <h2>The problem</h2>
+  <div><p>A ball on a beam rolls away at the slightest tilt. The machine has to keep it at one spot by tilting the beam, and its only feedback is an ultrasonic sensor at the end of the beam, which gives noisy readings.</p></div>
+</section>
+<section class="band">
+  <h2>The control loop</h2>
+  <div>
+    <p>A Python program on the Raspberry Pi runs 50 times a second. It reads the ball's distance, compares it with the 17 cm set point and sets the servo's pulse width, which tilts the beam through a linkage.</p>
+    <dl class="figures"><div><dt>K<sub>p</sub></dt><dd>4.0</dd></div><div><dt>K<sub>i</sub></dt><dd>0.1</dd></div><div><dt>K<sub>d</sub></dt><dd>9.0</dd></div><div><dt>Loop rate</dt><dd>50 Hz</dd></div></dl>
+  </div>
+</section>
+<section class="band">
+  <h2>Making it reliable</h2>
+  <div>
+    <ul>
+      <li><b>False readings.</b> I wrote a script that maps the beam to find where the sensor glitches. Echoes from the walls and ceiling were the cause, so the loop now gives up on an echo after 20 ms and ignores anything outside 2 to 20 cm.</li>
+      <li><b>Integral windup.</b> The integral term resets when the error passes 15 cm.</li>
+      <li><b>Jerky motion.</b> The servo moves at most 110 µs per step, or 170 µs when recovering the ball.</li>
+      <li><b>Falling off the ends.</b> Corrections get stronger near both ends of the beam, to catch the ball before it drops.</li>
+      <li><b>Lost ball.</b> The beam goes flat whenever the ball is gone.</li>
+    </ul>
+  </div>
+</section>
+<section class="band">
+  <h2>Result</h2>
+  <div>
+    <p>The live position log shows the ball held at the 17 cm set point, mostly within about 3 cm either way.</p>
+    <div class="bars">
+      <p>Readings accepted <b>2 to 20 cm</b></p><div><i style="margin-left:10%;width:90%"></i></div>
+      <p>Where the ball mostly stayed <b>about 14 to 20 cm</b></p><div><i class="hot" style="margin-left:70%;width:30%"></i></div>
+      <small>Distance from the sensor, 0 to 20 cm</small>
+    </div>
+  </div>
+</section>

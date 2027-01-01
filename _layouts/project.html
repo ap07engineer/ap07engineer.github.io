@@ -1,0 +1,30 @@
+---
+layout: default
+---
+<div class="band title">
+  <h1>{{ page.title }}</h1>
+  <p class="lead">{{ page.summary }}</p>
+  <dl>{% for f in page.facts %}<div><dt>{{ f[0] }}</dt><dd>{{ f[1] }}</dd></div>{% endfor %}</dl>
+</div>
+{% if page.video %}<figure class="band video">
+  <a class="play" href="https://youtu.be/{{ page.video }}" data-video="{{ page.video }}"><img src="{{ page.hero }}" alt="{{ page.hero_alt }}"><span>Play video</span></a>
+  <figcaption>{{ page.hero_caption }}</figcaption>
+</figure>
+<script>
+document.querySelector('.play').addEventListener('click', e => {
+  e.preventDefault();
+  const a = e.currentTarget, f = document.createElement('iframe');
+  f.src = 'https://www.youtube-nocookie.com/embed/' + a.dataset.video + '?autoplay=1';
+  f.title = 'Video: {{ page.title }}';
+  f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+  f.referrerPolicy = 'strict-origin-when-cross-origin';
+  a.replaceWith(f);
+  f.focus();
+});
+</script>{% endif %}
+<article>{{ content }}</article>
+{% assign others = site.pages | where: "layout", "project" | sort: "order" %}
+<section class="band more">
+  <h2>More projects</h2>
+  <ul>{% for p in others %}{% if p.url != page.url %}<li><a href="{{ p.url }}"><img src="{{ p.card }}" alt="" loading="lazy">{{ p.title }}</a></li>{% endif %}{% endfor %}</ul>
+</section>

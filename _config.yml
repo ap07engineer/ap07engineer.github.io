@@ -1,0 +1,11 @@
+title: Aayan Patil
+description: Engineering projects in CAD, 3D printing, simulation and control.
+url: https://ap07engineer.github.io
+
+# Files that stay in the repo but off the website.
+exclude:
+  - README.md
+  - images/energy-harvester/project-info.md
+  - images/pid-balancer/project-info.md
+  - images/smart-greeter-arm/project-info.md
+  - images/wind-turbine # remove this line to publish the wind turbine project (see README.md)
