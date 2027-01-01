@@ -20,4 +20,3 @@ Result:
 - 03-fea.jpg: caption "Composite shell FEA under gust load: tension in the pressure skin, compression in the suction skin, and 4.10 m tip deflection against a 4.5 m limit."
 - 04-original-fea.jpg: caption "Original blade under a 415 kN wind load: peak 15 MPa near the root. Low stress because the section is nearly solid, carrying far more material than needed."
 
-Note: confirm with Prof. Ahmed before publishing, since this builds on another student's report.

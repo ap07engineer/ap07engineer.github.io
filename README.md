@@ -9,11 +9,6 @@ Portfolio site, built by GitHub Pages (Jekyll) on every push to `main`.
 
 To replace a photo, upload a new one under the same name.
 
-## Publishing the wind turbine project
-It is hidden until Prof. Ahmed agrees to it. Then:
-1. In `projects/wind-turbine.html`, change `published: false` to `published: true`.
-2. In `_config.yml`, delete the `images/wind-turbine` line and add `images/wind-turbine/project-info.md` in its place.
-
 ## Preview
 ```
 gem install jekyll:3.10.0 webrick

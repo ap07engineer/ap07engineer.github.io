@@ -8,4 +8,4 @@ exclude:
   - images/energy-harvester/project-info.md
   - images/pid-balancer/project-info.md
   - images/smart-greeter-arm/project-info.md
-  - images/wind-turbine # remove this line to publish the wind turbine project (see README.md)
+  - images/wind-turbine/project-info.md
