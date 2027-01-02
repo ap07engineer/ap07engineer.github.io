@@ -56,7 +56,8 @@ layout: default
       <div>
         <h3>{{ j.role }}</h3>
         <p class="org">{{ j.org }}</p>
-        <p>{{ j.about }}</p>
+        <p>{{ j.about }}</p>{% if j.points %}
+        <ul>{% for p in j.points %}<li>{{ p }}</li>{% endfor %}</ul>{% endif %}
         <p class="tag">{{ j.skills }}</p>
       </div>
     </li>{% endfor %}

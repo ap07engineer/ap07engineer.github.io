@@ -65,10 +65,11 @@ nav { display: flex; flex-wrap: wrap; gap: 0 24px; }
 .cards .soon h3 { font-weight: 600; }
 
 .jobs { list-style: none; padding: 0; }
-.jobs li { display: grid; grid-template-columns: 1fr 3.2fr; gap: 6px 32px; max-width: none; padding-block: 22px; border-top: 1px solid var(--rule); }
-.jobs li:first-child { border: 0; padding-top: 0; }
+.jobs > li { display: grid; grid-template-columns: 1fr 3.2fr; gap: 6px 32px; max-width: none; padding-block: 22px; border-top: 1px solid var(--rule); }
+.jobs > li:first-child { border: 0; padding-top: 0; }
 .jobs div { display: grid; gap: 6px; }
 .jobs .dates { padding-top: 4px; font-size: 15px; }
+.jobs ul { list-style: disc; padding-left: 20px; display: grid; gap: 6px; max-width: 44em; margin-block: 4px; }
 .org { font-weight: 600; }
 .tools { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px clamp(24px, 4vw, 56px); }
 .tools p { margin-top: 6px; }
@@ -145,7 +146,7 @@ article ul { padding-left: 20px; display: grid; gap: 12px; }
 .more a { font-weight: 650; }
 
 @media (max-width: 700px) {
-  .hero, .fig, .cards, .jobs li, .tools, article section, .steps { grid-template-columns: 1fr; }
+  .hero, .fig, .cards, .jobs > li, .tools, article section, .steps { grid-template-columns: 1fr; }
   .legend { border-left: 0; border-top: 1px solid var(--ink); }
   .legend ol, .legend p { padding-inline: 16px; }
   .drawing b { width: 24px; height: 24px; font-size: 13px; }

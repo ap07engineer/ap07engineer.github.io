@@ -1,4 +1,4 @@
-# Newest first.
+# Newest first. "points" is an optional list of details.
 - dates: Sep 2026 to present
   role: Undergraduate Research Assistant
   org: University of Ottawa, Faculty of Engineering
@@ -7,7 +7,11 @@
 - dates: Jun 2026 to Aug 2026
   role: Software Engineer Intern
   org: Harms and Humans
-  about: Built a Flask backend and React Native app features, and resolved more than 25 bugs in pre-release QA.
+  about: Worked on the backend, the mobile app and pre-release testing.
+  points:
+    - "<b>Backend:</b> developed a Flask and GPT-4o service that uses vector embeddings to match products and log clean ones to the database."
+    - "<b>Mobile app:</b> built React Native and Expo Router features backed by Firebase, including photo comparison for reports."
+    - "<b>Quality assurance:</b> ran pre-release testing and resolved more than 25 bugs, including critical authentication, data exposure and input validation flaws."
   skills: Python / Flask / React Native / QA
 - dates: Sep 2025 to Apr 2026
   role: Mechanical Design Engineer
