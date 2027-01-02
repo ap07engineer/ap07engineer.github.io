@@ -24,3 +24,4 @@ What I'd change: the rod's actual force was never characterized, so the gear rat
 - 05-prototypes.jpg: infill density and snap-fit closure fatigue test pieces (cropped from poster)
 - 06-electronics.jpg: custom Schottky rectifier (cropped from poster, LOW-RES, replace with original photo if available)
 - 07-poster.jpg: full project poster, click to enlarge
+- 08-cover.jpg: CAD render used as the cover photo on the homepage project card
